@@ -1,4 +1,4 @@
 Welcome to the chores-app wiki!
 
 * [Schema]()
-* [MVPs]()
+* [MVP List](https://github.com/steph-meyering/chores-app/wiki/MVP-List)
