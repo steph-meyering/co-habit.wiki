@@ -33,10 +33,6 @@ Bills
   * All Household Bills
 * Google Calendar
 
-
 Settings
 * Edit Household
-
-
-
 
