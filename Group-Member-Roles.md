@@ -1,10 +1,10 @@
 Sara Sampson, Stephane Meyering, Steven Davies
 
 __Monday__
-* Wiki / project proposal
+* Wiki / project proposal - Team
 
 __Tuesday__
-* User Auth Backend
+* User Auth Backend - Steven
 * `SignupForm` - CreateHousehold, JoinHousehold
 * `LoginForm`
 * Demo User Login
@@ -27,6 +27,6 @@ __Friday__
 * `Settings`
 
 __Weekend__
-* Complete Production README.md
+* Complete Production README.md - Team
 * Polish CSS 
 * Finish testing and debugging - Team
