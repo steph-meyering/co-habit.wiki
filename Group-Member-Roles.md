@@ -2,9 +2,7 @@ Sara Sampson, Stephane Meyering, Steven Davies
 
 Production Read Me
 
-
 Deploy to Heroku
-
 
 User Auth 
 * Backend
@@ -16,6 +14,9 @@ User Auth
 
 Chores
 * Backend CRUD
+* Your assigned chores
+* All household chores
+* Create/update chore
 
 Events
 * Backend CRUD
@@ -24,6 +25,17 @@ Events
   * All Events
   * Upcoming Events
 * Google Calendar
+
+Bills
+* Backend CRUD
+* Events
+  * What you owe
+  * All Household Bills
+* Google Calendar
+
+
+Settings
+* Edit Household
 
 
 
