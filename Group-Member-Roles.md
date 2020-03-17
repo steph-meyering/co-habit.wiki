@@ -5,9 +5,10 @@ __Monday__
 
 __Tuesday__
 * User Auth Backend - Steven
-* `SignupForm` - CreateHousehold, JoinHousehold
-* `LoginForm`
+* `SignupForm` - CreateHousehold, JoinHousehold - Steven
+* `LoginForm` - Steven
 * Demo User Login
+* Logo 
 
 __Wednesday__
 * `Splash`
