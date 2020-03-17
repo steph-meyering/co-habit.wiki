@@ -1,40 +1,32 @@
 Sara Sampson, Stephane Meyering, Steven Davies
 
+__Monday__
+* Wiki / project proposal
 
-User Auth 
-* Backend
-* Splash Page
-* Signup Form
-  * Create Household
-  * Join Household
-* Login Form
+__Tuesday__
+* User Auth Backend
+* `SignupForm` - CreateHousehold, JoinHousehold
+* `LoginForm`
+* Demo User Login
 
-Deploy to Heroku
+__Wednesday__
+* `Splash`
+* `SideBar`
+* Chores CRUD backend
+* `Chores` - `YourChores`, `AllHouseholdChores`, `ChoresForm`
 
-Chores
-* Backend CRUD
-* Your assigned chores
-* All household chores
-* Create/update chore
+__Thursday__
+* Deploy to Heroku - Team reviews any merge conflicts
+* Events CRUD backend
+* `Events` - `UpcomingEvents`, `EventForm`
+* Google calendar integration
 
-Events
-* Backend CRUD
-* Events
-  * New Event Form 
-  * All Events
-  * Upcoming Events
-* Google Calendar
+__Friday__
+* Bills CRUD backend 
+* `Bills` - `YourBill`, `AllHouseholdBills`, `BillForm`
+* `Settings`
 
-Bills
-* Backend CRUD
-* Bills
-  * What you owe
-  * All Household Bills
-* Google Calendar
-
-
-Add Demo User Login
-
-Complete Production README.md - Jeremiah
-Polish CSS 
-Finish testing and debugging - All team members
+__Weekend__
+* Complete Production README.md
+* Polish CSS 
+* Finish testing and debugging - Team
