@@ -12,8 +12,8 @@ __Tuesday__
 __Wednesday__
 * `Splash`
 * `SideBar`
-* Chores CRUD backend
-* `Chores` - `YourChores`, `AllHouseholdChores`, `ChoresForm`
+* Chores CRUD backend - Sara
+* `Chores` - `YourChores`, `AllHouseholdChores`, `ChoresForm`- Sara
 
 __Thursday__
 * Deploy to Heroku - Team reviews any merge conflicts
@@ -22,8 +22,8 @@ __Thursday__
 * Google calendar integration
 
 __Friday__
-* Bills CRUD backend 
-* `Bills` - `YourBill`, `AllHouseholdBills`, `BillForm`
+* Bills CRUD backend - Stephane
+* `Bills` - `YourBill`, `AllHouseholdBills`, `BillForm`- Stephane
 * `Settings`
 
 __Weekend__
