@@ -1,8 +1,5 @@
 Sara Sampson, Stephane Meyering, Steven Davies
 
-Production Read Me
-
-Deploy to Heroku
 
 User Auth 
 * Backend
@@ -11,6 +8,8 @@ User Auth
   * Create Household
   * Join Household
 * Login Form
+
+Deploy to Heroku
 
 Chores
 * Backend CRUD
@@ -28,11 +27,14 @@ Events
 
 Bills
 * Backend CRUD
-* Events
+* Bills
   * What you owe
   * All Household Bills
 * Google Calendar
 
-Settings
-* Edit Household
 
+Add Demo User Login
+
+Complete Production README.md - Jeremiah
+Polish CSS 
+Finish testing and debugging - All team members
