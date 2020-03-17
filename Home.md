@@ -1,4 +1,4 @@
-Welcome to the chores-app wiki!
+Welcome to the CO-HABIT wiki!
 
 * [Background and Overview](https://github.com/steph-meyering/chores-app/wiki/Background-and-Overview)
 * [Functionality and MVPs](https://github.com/steph-meyering/chores-app/wiki/MVP-List)
